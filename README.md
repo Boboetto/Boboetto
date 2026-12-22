@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://paypal.me/JuanEbbasta"><img src="https://img.shields.io/badge/Support%20my%20work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work on PayPal"></a>
+  <a href="https://paypal.me/jebbasta"><img src="https://img.shields.io/badge/Support%20my%20work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work on PayPal"></a>
 </p>
 
 🇮🇹 [Versione italiana più sotto](#italiano)
@@ -45,7 +45,7 @@ Everything here is free and made in my spare time. If something of mine made you
 - 🧪 testing on real hardware
 
 <p align="center">
-  <a href="https://paypal.me/JuanEbbasta"><img src="https://img.shields.io/badge/Donate-paypal.me%2FJuanEbbasta-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
+<a href="https://paypal.me/jebbasta/5USD"><img src="https://img.shields.io/badge/Donate-%245-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate $5"></a> <a href="https://paypal.me/jebbasta/10USD"><img src="https://img.shields.io/badge/Donate-%2410-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate $10"></a> <a href="https://paypal.me/jebbasta/15USD"><img src="https://img.shields.io/badge/Donate-%2415-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate $15"></a> <a href="https://paypal.me/jebbasta"><img src="https://img.shields.io/badge/Any%20amount-PayPal-0079C1?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate any amount"></a>
 </p>
 
 Any amount helps, and so does a ⭐ on a project, a bug report with logs or a test on a device I don't have. Thank you! 💜
@@ -58,6 +58,6 @@ Faccio giochi e strumenti per handheld **Linux ARM64**: port, fix e ricompilazio
 
 **Se ti sono stato utile, puoi offrirmi un caffè** ☕: le donazioni mi aiutano a tenere aggiornate le release, a ricompilare giochi staticamente, a sistemare problemi su Linux/ARM e a portare app e giochi da Android a Linux.
 
-👉 **[paypal.me/JuanEbbasta](https://paypal.me/JuanEbbasta)**
+👉 **[paypal.me/jebbasta](https://paypal.me/jebbasta)**
 
 Grazie anche per ogni ⭐, segnalazione di bug o test su dispositivi che non ho! 💜
